@@ -1,0 +1,380 @@
+[
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/",
+    "score": 83,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "warning",
+        "message": "4 image(s) missing alt text"
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/fr",
+    "score": 85,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (209 chars). May be truncated."
+      },
+      {
+        "type": "warning",
+        "message": "4 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro est un modèle Framer moderne pour restaurant avec une mise en page épurée, une navigation fluide et facile. Idéal pour présenter les menus, prendre des réservations et créer une forte présence en ligne.",
+      "canonical": "https://enlivened-gazelle-655376.framer.app/fr/",
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/events/candle-night",
+    "score": 89,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (22 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "#candle NIght - Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/about",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/blogs",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/contact-us",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/events",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/events/foodfest",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (18 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "#FOODFEST - Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/events/valentine%E2%80%99s",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (21 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "#valentine’s - Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/events/velvet-night",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (22 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "#Velvet Night - Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/menu",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  },
+  {
+    "url": "https://enlivened-gazelle-655376.framer.app/reservation",
+    "score": 91,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (6 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too long (183 chars). May be truncated."
+      },
+      {
+        "type": "info",
+        "message": "No canonical URL specified"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Savora",
+      "description": "Savaro is a modern restaurant Framer template with a clean layout, smooth flow, and easy navigation. Perfect for showing menus, taking bookings, and creating a strong online presence.",
+      "canonical": null,
+      "ogImage": "https://framerusercontent.com/images/lap9nORvjf4fK2kclyiTtq8R0.png"
+    }
+  }
+]
